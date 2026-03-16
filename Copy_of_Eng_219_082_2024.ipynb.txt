@@ -1,0 +1,88 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOLjoioes68mOpGy5CjSUbG",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/Jemoo21/Eng-219-082-2024/blob/main/Copy_of_Eng_219_082_2024.ipynb\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "owme9cW8cRxV",
+        "outputId": "5aa6dd0a-abc0-4c3c-9d6f-a1c770383bc7"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "7.777777777777778\n"
+          ]
+        }
+      ],
+      "source": [
+        "\n",
+        "# Exercise 01.1: Fahrenheit to Celsius\n",
+        "T_f = 46   # Fahrenheit temperature\n",
+        "T_c = 5 * (T_f - 32) / 9\n",
+        "print(T_c)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "# Exercise 01.2: Mortgage interest calculation\n",
+        "principal = 172000\n",
+        "boe_rate = 2.25 / 100   # convert % to decimal\n",
+        "rate_over_boe = 1.49 / 100\n",
+        "\n",
+        "annual_rate = boe_rate + rate_over_boe\n",
+        "interest = principal * annual_rate / 12\n",
+        "print(interest)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "f03CywBjcXpE",
+        "outputId": "40c0c590-b913-46d2-bfb7-f616b83e8b7a"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "536.0666666666667\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
